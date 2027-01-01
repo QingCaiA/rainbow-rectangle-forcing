@@ -1,8 +1,10 @@
-# Rainbow one-subdivisions with prescribed colour counts
+# Forcing rainbow one-subdivisions of bipartite multigraphs
 
 [Paper and proofs](PAPER.md) · [中文成果说明](README.zh-CN.md) · [Proof map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Verification](verification/check.txt)
 
-For any fixed finite bipartite multigraph $F$, replacing every edge by its own path of length two gives a simple graph $S(F)$. For every sufficiently large $k$, there is a realizable distribution of $k$ colour counts on $\lfloor k^{4/3}/L_F\rfloor$ vertices such that **every** realization contains a rainbow $S(F)$. The two parts of the core have no fixed size restriction. Isolated vertices and parallel edges are allowed.
+For every fixed finite bipartite multigraph $F$, a single list of colour counts can force a rainbow one-subdivision $S(F)$ in every realization. Each edge of $F$ is replaced by its own path of length two. Parallel edges and isolated vertices are allowed, with no size restriction on either part.
+
+For each sufficiently large $k$, the forcing list is realizable and has $k$ entries for a complete graph on $\lfloor k^{4/3}/L_F\rfloor$ vertices, where $L_F$ is a positive constant depending only on $F$.
 
 If a nonempty set of $u$ original vertices supports at least $2u$ edges with multiplicities, then
 $$
@@ -10,7 +12,7 @@ $$
 $$
 This includes $S(K_{s,t})$ for all fixed $s,t\ge4$. In [Wu and Yan's formulation](https://arxiv.org/pdf/2309.05606#page=2), $g$ is the least starting order from which every ordered nonnegative distribution has a rainbow-free realization. The [earlier short-path result](https://github.com/QingCaiA/rainbow-short-paths/tree/5c91f6319f5fa8799efec52144fe3c017304b102) supplied the upper bound and treated cores with one side of size at most four. The extension here concerns the forcing direction.
 
-## Mathematical entry points
+## Proof components and hypotheses
 
 | Input | Output |
 |---|---|
